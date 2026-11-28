@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FORKCAST
 
-## Getting Started
+**Don't just make a decision. Stress-test it first.**
 
-First, run the development server:
+FORKCAST is an AI decision stress-testing platform that helps people explore plausible futures, challenge assumptions, and compare alternative paths before committing to consequential decisions.
+
+Rather than claiming to predict what will happen, FORKCAST gives users a structured environment for thinking through uncertainty.
+
+## The experience
+
+1. **Describe a decision** — provide the circumstances, constraints, and time horizon.
+2. **Explore three scenario lenses**:
+   - **The Breakthrough:** a favourable but plausible future.
+   - **The Twist:** an unexpected development that could change the situation.
+   - **The Warning:** an adverse but plausible future.
+3. **Examine the reasoning** — review assumptions, risks, opportunities, evidence, and uncertainties.
+4. **Create an alternative path** — change an important decision variable while preserving the original decision.
+5. **Compare paths** — examine what may change, what remains, and the potential trade-offs.
+
+Scenarios are explorations, not predictions, guarantees, or objectively calculated probabilities. AI-generated analysis should be treated as hypotheses to examine, not facts.
+
+## Try FORKCAST
+
+**Live application:** https://forkcast-nine-khaki.vercel.app
+
+The application includes a clearly labelled fictional demo experience so the core workflow can be explored without live AI credentials.
+
+## Built with
+
+- [Next.js](https://nextjs.org/) and React
+- TypeScript
+- Tailwind CSS
+- [OpenAI API](https://platform.openai.com/docs/)
+- Zod for structured validation
+- Framer Motion
+- Lucide React
+- [Vercel](https://vercel.com/) for deployment
+
+## Run locally
+
+### Requirements
+
+- Node.js and npm
+- An OpenAI API key only if you intend to enable live generation
+
+### Installation
+
+```bash
+git clone https://github.com/joshuaesiso/forkcast.git
+cd forkcast
+npm install
+```
+
+Create a local `.env.local` file in the project root if you need live AI generation:
+
+```env
+OPENAI_API_KEY=your_openai_api_key
+OPENAI_MODEL=your_supported_model
+FORKCAST_LIVE_GENERATION_ENABLED=false
+```
+
+Keep live generation disabled unless you have configured appropriate shared rate limits and usage controls. Set `FORKCAST_LIVE_GENERATION_ENABLED=true` only in a suitably protected environment after those controls are in place. Never expose the API key through a `NEXT_PUBLIC_` variable or commit it to Git.
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project status
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+FORKCAST is an early-stage, independently built project. The current focus is demonstrating the core decision exploration, scenario generation, alternative branching, and comparison experience. Live AI availability depends on server configuration and provider access; demo mode is available without an API key.
 
-## Learn More
+## Responsible use
 
-To learn more about Next.js, take a look at the following resources:
+FORKCAST is a decision-support and exploration tool, not a substitute for professional advice or independent research. It does not know the future. Users should verify important information, challenge generated assumptions, and make their own decisions.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+For live generation and branching, decision content is sent to OpenAI. The application does not promise zero retention; applicable provider abuse-monitoring policies may still apply. Avoid entering highly sensitive personal or confidential information.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Repository
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+https://github.com/joshuaesiso/forkcast
