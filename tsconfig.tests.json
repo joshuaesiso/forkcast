@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "rootDir": ".",
+    "outDir": ".next/forkcast-test-run",
+    "incremental": false,
+    "noEmit": false,
+    "plugins": [],
+    "types": ["node"]
+  },
+  "include": ["src/lib/**/*.ts", "tests/**/*.test.ts"],
+  "exclude": ["node_modules"]
+}

@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "tsc -p tsconfig.tests.json && node --test .next/forkcast-test-run/tests/*.test.js"
   },
   "dependencies": {
     "framer-motion": "^14.14.0",
