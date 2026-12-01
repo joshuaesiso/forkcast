@@ -105,7 +105,7 @@ These are local checks. No real OpenAI integration test, browser automation test
 
 ### Not implemented
 
-- No production-grade distributed rate limiting, shared usage budgets, concurrency controls, or durable spend accounting. No distributed or platform-level rate limiter or shared usage-control service was found.
+- No distributed or platform-level rate limiter, shared usage-budget service, concurrency-control mechanism, or durable spend-accounting system was found.
 - No authentication, database, payment flow, or persistent decision storage. Browser result and branch state is transient.
 - No automated semantic validation that comparison analysis is entailed by evidence excerpts.
 - No real OpenAI integration test or automated browser/UI test.
